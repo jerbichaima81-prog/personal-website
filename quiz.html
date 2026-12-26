@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quiz | Chaima Jerbi</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <body class="d-flex flex-column min-vh-100">
+    <!-- Menu -->
+    <header class="navbar navbar-expand-xl" data-bs-theme="dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Chaima Jerbi</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+            <nav class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="academic.html">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="experience.html">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+                    <li class="nav-item"><a class="nav-link" href="passions.html">Passions</a></li>
+                    <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+                    <li class="nav-item"><a class="nav-link" href="iit.html">IIT</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!-- Page content -->
+    <main class="container py-4 flex-grow-1">
+        <h1 class="mb-4">Computer quiz</h1>
+        <p>10 easy questions. Everyone can try.</p>
+        <form onsubmit="checkQuiz(event)">
+            <fieldset class="card card-body mb-3">
+                <legend class="h6">1. Which device do you use to type text?</legend>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q1" value="Speaker" required> Speaker</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q1" value="Keyboard" required> Keyboard</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q1" value="Monitor" required> Monitor</label>
+            </fieldset>
+            <fieldset class="card card-body mb-3">
+                <legend class="h6">2. Which device shows pictures?</legend>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q2" value="Mouse" required> Mouse</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q2" value="Microphone" required> Microphone</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q2" value="Monitor" required> Monitor</label>
+            </fieldset>
+            <fieldset class="card card-body mb-3">
+                <legend class="h6">3. Which part is the brain of the computer?</legend>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q3" value="Processor (CPU)" required> Processor (CPU)</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q3" value="Screen" required> Screen</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q3" value="Keyboard" required> Keyboard</label>
+            </fieldset>
+            <fieldset class="card card-body mb-3">
+                <legend class="h6">4. Which one is a web browser?</legend>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q4" value="Windows" required> Windows</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q4" value="Google Chrome" required> Google Chrome</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q4" value="Microsoft Word" required> Microsoft Word</label>
+            </fieldset>
+            <fieldset class="card card-body mb-3">
+                <legend class="h6">5. Which one is a programming language?</legend>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q5" value="Wi-Fi" required> Wi-Fi</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q5" value="USB" required> USB</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q5" value="Python" required> Python</label>
+            </fieldset>
+            <fieldset class="card card-body mb-3">
+                <legend class="h6">6. What does Wi-Fi do?</legend>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q6" value="Connects to the internet without a cable" required> Connects to the internet without a cable</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q6" value="Prints on paper" required> Prints on paper</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q6" value="Charges a battery" required> Charges a battery</label>
+            </fieldset>
+            <fieldset class="card card-body mb-3">
+                <legend class="h6">7. Which shortcut copies text?</legend>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q7" value="Ctrl + Z" required> Ctrl + Z</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q7" value="Ctrl + C" required> Ctrl + C</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q7" value="Ctrl + V" required> Ctrl + V</label>
+            </fieldset>
+            <fieldset class="card card-body mb-3">
+                <legend class="h6">8. Which program is best for calculations?</legend>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q8" value="Paint" required> Paint</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q8" value="Notepad" required> Notepad</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q8" value="Excel" required> Excel</label>
+            </fieldset>
+            <fieldset class="card card-body mb-3">
+                <legend class="h6">9. Which password is the strongest?</legend>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q9" value="T7#mq9!Lp2" required> T7#mq9!Lp2</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q9" value="123456" required> 123456</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q9" value="password" required> password</label>
+            </fieldset>
+            <fieldset class="card card-body mb-3">
+                <legend class="h6">10. Which one is an operating system?</legend>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q10" value="Facebook" required> Facebook</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q10" value="Windows" required> Windows</label>
+                <label class="form-check"><input class="form-check-input" type="radio" name="q10" value="YouTube" required> YouTube</label>
+            </fieldset>
+            <button class="btn btn-main">Submit answers</button>
+        </form>
+        <div id="result" class="mt-4" aria-live="polite"></div>
+        <script src="js/quiz.js"></script>
+</main>
+    <!-- Footer -->
+    <footer class="text-center py-3">© 2026 Chaima Jerbi</footer>
+    <script src="bootstrap/bootstrap.bundle.min.js"></script>
+</body>
+</html>
