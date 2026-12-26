@@ -1,0 +1,9 @@
+/* Colours */
+header, footer { background: #1f3a5f; color: #ffffff; }
+h1, h2 { color: #1f3a5f; }
+h1 { border-bottom: 4px solid #d99a2b; padding-bottom: 8px; }
+/* Active page in the menu */
+header .nav-link.active { color: #f0b84a !important; }
+/* Main button */
+.btn-main { background: #d99a2b; color: #111111; }
+.btn-main:hover { background: #f0b84a; }
